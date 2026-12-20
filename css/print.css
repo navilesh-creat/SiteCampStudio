@@ -1,0 +1,53 @@
+/* Simple print stylesheet: resets dark theme to crisp black-on-white */
+@media print {
+  .site-header,
+  .site-footer,
+  .fab-contact,
+  .back-to-top,
+  .toast-region,
+  .consent-banner,
+  .consent-modal-backdrop,
+  .skip-link,
+  .btn,
+  .copy-btn {
+    display: none !important;
+  }
+
+  body,
+  html {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 11pt;
+    line-height: 1.45;
+  }
+
+  h1, h2, h3, p, li, a {
+    color: #000000 !important;
+  }
+
+  .section,
+  .section-surface,
+  .section-muted {
+    padding-block: 1.25rem;
+    background: #FFFFFF !important;
+    border: 0;
+  }
+
+  .card,
+  .team-card,
+  .form-card,
+  .service-detail-card,
+  .vtimeline-card,
+  .commitment-row {
+    background: #FFFFFF !important;
+    border: 1px solid #CCCCCC !important;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+    color: #444444;
+  }
+}
