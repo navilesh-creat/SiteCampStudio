@@ -356,6 +356,7 @@
 }
 
 .team-card {
+  position: relative;
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
@@ -363,9 +364,121 @@
   display: flex;
   flex-direction: column;
   height: 100%;
+  transition: transform var(--duration-base) var(--ease-out),
+              box-shadow var(--duration-base) var(--ease-out),
+              border-color var(--duration-base) var(--ease-out);
+}
+
+.team-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Role-based color auras to distinguish Founder, Co-Founders, and Team Assistant */
+.team-card--founder {
+  background:
+    radial-gradient(120% 85% at 50% 100%, rgba(209, 107, 69, 0.28) 0%, rgba(209, 107, 69, 0.08) 52%, transparent 80%),
+    linear-gradient(180deg, #352922 0%, #302621 100%);
+  border-color: rgba(224, 138, 104, 0.65);
+  box-shadow:
+    0 0 0 1px rgba(224, 138, 104, 0.16),
+    0 12px 32px rgba(209, 107, 69, 0.22),
+    0 4px 14px rgba(0, 0, 0, 0.32);
+}
+
+.team-card--founder:hover {
+  border-color: rgba(235, 156, 120, 0.85);
+  box-shadow:
+    0 0 0 1px rgba(235, 156, 120, 0.28),
+    0 16px 40px rgba(209, 107, 69, 0.32),
+    0 6px 18px rgba(0, 0, 0, 0.38);
+}
+
+.team-card--founder .team-role {
+  color: #F2A57E;
+}
+
+.team-card--cofounder {
+  background:
+    radial-gradient(120% 85% at 50% 100%, rgba(96, 165, 195, 0.22) 0%, rgba(96, 165, 195, 0.06) 52%, transparent 80%),
+    linear-gradient(180deg, #262E32 0%, #242B2F 100%);
+  border-color: rgba(126, 192, 220, 0.48);
+  box-shadow:
+    0 0 0 1px rgba(126, 192, 220, 0.12),
+    0 12px 30px rgba(96, 165, 195, 0.16),
+    0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+.team-card--cofounder:hover {
+  border-color: rgba(145, 206, 232, 0.72);
+  box-shadow:
+    0 0 0 1px rgba(145, 206, 232, 0.22),
+    0 16px 36px rgba(96, 165, 195, 0.24),
+    0 6px 18px rgba(0, 0, 0, 0.36);
+}
+
+.team-card--cofounder .team-role {
+  color: #8CD0EA;
+}
+
+.team-card--assistant {
+  background:
+    radial-gradient(120% 85% at 50% 100%, rgba(111, 192, 142, 0.2) 0%, rgba(111, 192, 142, 0.05) 52%, transparent 80%),
+    linear-gradient(180deg, #263029 0%, #242C27 100%);
+  border-color: rgba(111, 192, 142, 0.44);
+  box-shadow:
+    0 0 0 1px rgba(111, 192, 142, 0.1),
+    0 12px 28px rgba(111, 192, 142, 0.14),
+    0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+.team-card--assistant:hover {
+  border-color: rgba(136, 208, 164, 0.68);
+  box-shadow:
+    0 0 0 1px rgba(136, 208, 164, 0.2),
+    0 16px 34px rgba(111, 192, 142, 0.22),
+    0 6px 18px rgba(0, 0, 0, 0.36);
+}
+
+.team-card--assistant .team-role {
+  color: #8AD1A6;
+}
+
+.team-badge {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+  z-index: 2;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.team-card--founder .team-badge {
+  background-color: rgba(209, 107, 69, 0.92);
+  color: #1F1A17;
+  box-shadow: 0 2px 10px rgba(209, 107, 69, 0.38);
+}
+
+.team-card--cofounder .team-badge {
+  background-color: rgba(31, 44, 51, 0.86);
+  color: #9AD7F0;
+  border: 1px solid rgba(126, 192, 220, 0.55);
+}
+
+.team-card--assistant .team-badge {
+  background-color: rgba(28, 41, 33, 0.86);
+  color: #93D9AE;
+  border: 1px solid rgba(111, 192, 142, 0.5);
 }
 
 .team-photo-wrap {
+  position: relative;
   aspect-ratio: 1 / 1;
   width: 100%;
   background-color: var(--color-surface-muted);
@@ -374,6 +487,18 @@
   align-items: center;
   justify-content: center;
   color: var(--color-text-muted);
+}
+
+.team-card--founder .team-photo-wrap {
+  border-bottom-color: rgba(224, 138, 104, 0.32);
+}
+
+.team-card--cofounder .team-photo-wrap {
+  border-bottom-color: rgba(126, 192, 220, 0.25);
+}
+
+.team-card--assistant .team-photo-wrap {
+  border-bottom-color: rgba(111, 192, 142, 0.22);
 }
 
 .team-photo-wrap img {
