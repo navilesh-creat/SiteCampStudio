@@ -2,6 +2,18 @@
 
 Replace every placeholder item listed below before launching SiteCamp Studio publicly.
 
+## 0. Launch Day
+- [ ] **LAUNCH DAY: revert noindex and robots.txt**
+  - Remove `<meta name="robots" content="noindex, nofollow">` from `index.html`, `services.html`, `process.html`, `about.html`, `faq.html`, `contact.html`, and `privacy.html` (leave `noindex, nofollow` on `work.html` until case studies are ready, and restore `noindex` on `404.html`).
+  - Restore `robots.txt` to:
+    ```txt
+    User-agent: *
+    Allow: /
+    Disallow: /work.html
+
+    Sitemap: https://sitecampstudio.xyz/sitemap.xml
+    ```
+
 ## 1. Launch Blockers: Contact Details & Domain
 - [ ] **LAUNCH BLOCKER:** Replace placeholder phone number `+91 00000 00000` / `tel:+910000000000` across `js/config/site-config.js` and all HTML pages.
 - [ ] **LAUNCH BLOCKER:** Remove the `(placeholder)` label beside the phone number on `contact.html`.
@@ -15,12 +27,12 @@ Replace every placeholder item listed below before launching SiteCamp Studio pub
 - [ ] Test enquiry form delivery and consent-gated GA4 events after adding keys.
 
 ## 3. Team Section (`about.html`)
-Currently renders 4 clean neutral placeholder cards. Never invent names, bios or credentials.
-- [ ] Team Member 1: real name, role, short bio, square WebP photo (with descriptive alt text), optional LinkedIn URL.
-- [ ] Team Member 2: real name, role, short bio, square WebP photo (with descriptive alt text), optional LinkedIn URL.
-- [ ] Team Member 3: real name, role, short bio, square WebP photo (with descriptive alt text), optional LinkedIn URL.
-- [ ] Team Member 4: real name, role, short bio, square WebP photo (with descriptive alt text), optional LinkedIn URL.
-- [ ] Once real team details are added, replace the `Photo coming soon` text, remove the `data-placeholder="true"` attributes and placeholder HTML comments, and add `Person` schema objects in `about.html`.
+- [x] Team Member 1: Navilesh Bhatti — Founder · Lead Developer / Sr. Developer (`assets/images/team/navilesh-bhatti.webp`).
+- [x] Team Member 2: Livsharandeep Singh — Co-Founder · Finance & Operations Manager (`assets/images/team/livsharandeep-singh.webp`).
+- [x] Team Member 3: Abhishek Sahani — Co-Founder · Business Development Executive (`assets/images/team/abhishek-sahani.webp`).
+- [x] Team Member 4: Gourav Singh — Team Assistant (`assets/images/team/gourav-singh.webp`).
+- [x] Replaced placeholders, removed `data-placeholder="true"` attributes and placeholder comments, and added `Person` schema objects in `about.html`.
+- [ ] Optional: add LinkedIn URLs and custom bios if desired.
 
 ## 4. Social Profiles & Brand Assets
 - [ ] Add `sameAs` profile URLs to the `Organization` schema in `index.html` once official social accounts exist.

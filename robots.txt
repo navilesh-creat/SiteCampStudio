@@ -1,5 +1,2 @@
 User-agent: *
-Allow: /
-Disallow: /work.html
-
-Sitemap: https://sitecampstudio.xyz/sitemap.xml
+Disallow: /

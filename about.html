@@ -8,7 +8,9 @@
   <title>About Our Web Design Studio &amp; Team | SiteCamp Studio</title>
   <meta name="description" content="Our approach, why small businesses choose SiteCamp Studio, and the team building every website from scratch.">
   <link rel="canonical" href="https://sitecampstudio.xyz/about.html">
-  <meta name="theme-color" content="#202020">
+    <!-- Pre-launch lockdown: remove on launch day -->
+  <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#202020">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SiteCamp Studio">
@@ -37,10 +39,42 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sitecampstudio.xyz/" },
-      { "@type": "ListItem", "position": 2, "name": "About", "item": "https://sitecampstudio.xyz/about.html" }
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sitecampstudio.xyz/" },
+          { "@type": "ListItem", "position": 2, "name": "About", "item": "https://sitecampstudio.xyz/about.html" }
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Navilesh Bhatti",
+        "jobTitle": "Founder, Lead Developer & Sr. Developer",
+        "image": "https://sitecampstudio.xyz/assets/images/team/navilesh-bhatti.webp",
+        "worksFor": { "@type": "Organization", "name": "SiteCamp Studio" }
+      },
+      {
+        "@type": "Person",
+        "name": "Livsharandeep Singh",
+        "jobTitle": "Co-Founder, Finance & Operations Manager",
+        "image": "https://sitecampstudio.xyz/assets/images/team/livsharandeep-singh.webp",
+        "worksFor": { "@type": "Organization", "name": "SiteCamp Studio" }
+      },
+      {
+        "@type": "Person",
+        "name": "Abhishek Sahani",
+        "jobTitle": "Co-Founder, Business Development Executive",
+        "image": "https://sitecampstudio.xyz/assets/images/team/abhishek-sahani.webp",
+        "worksFor": { "@type": "Organization", "name": "SiteCamp Studio" }
+      },
+      {
+        "@type": "Person",
+        "name": "Gourav Singh",
+        "jobTitle": "Team Assistant",
+        "image": "https://sitecampstudio.xyz/assets/images/team/gourav-singh.webp",
+        "worksFor": { "@type": "Organization", "name": "SiteCamp Studio" }
+      }
     ]
   }
   </script>
@@ -175,7 +209,7 @@
       </div>
     </section>
 
-    <!-- Our team: exactly 4 neutral placeholder cards -->
+    <!-- Our team: 4 team members -->
     <section class="section" id="team" aria-labelledby="team-heading">
       <div class="container">
         <div class="section-header">
@@ -185,75 +219,47 @@
         </div>
 
         <div class="team-grid">
-          <!-- Placeholder: real name, role, bio and square WebP photo pending (see CONTENT_TODO.md) -->
-          <article class="team-card" data-placeholder="true">
+          <article class="team-card">
             <div class="team-photo-wrap">
-              <div class="team-photo-placeholder">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="8" r="4"/>
-                  <path d="M4 20c1.6-4 5-6 8-6s6.4 2 8 6"/>
-                </svg>
-                <span>Photo coming soon</span>
-              </div>
+              <img src="assets/images/team/navilesh-bhatti.webp" alt="Portrait of Navilesh Bhatti, Founder and Lead Developer at SiteCamp Studio" width="512" height="512" loading="lazy" decoding="async">
             </div>
             <div class="team-body">
-              <h3 class="team-name">Team Member 1</h3>
-              <p class="team-role">Role to be added</p>
-              <p class="team-bio">Short bio to be added once confirmed.</p>
+              <h3 class="team-name">Navilesh Bhatti</h3>
+              <p class="team-role">Founder &middot; Lead Developer / Sr. Developer</p>
+              <p class="team-bio">Leads technical architecture and builds custom websites from scratch.</p>
             </div>
           </article>
 
-          <!-- Placeholder: real name, role, bio and square WebP photo pending (see CONTENT_TODO.md) -->
-          <article class="team-card" data-placeholder="true">
+          <article class="team-card">
             <div class="team-photo-wrap">
-              <div class="team-photo-placeholder">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="8" r="4"/>
-                  <path d="M4 20c1.6-4 5-6 8-6s6.4 2 8 6"/>
-                </svg>
-                <span>Photo coming soon</span>
-              </div>
+              <img src="assets/images/team/livsharandeep-singh.webp" alt="Portrait of Livsharandeep Singh, Co-Founder and Finance &amp; Operations Manager at SiteCamp Studio" width="512" height="512" loading="lazy" decoding="async">
             </div>
             <div class="team-body">
-              <h3 class="team-name">Team Member 2</h3>
-              <p class="team-role">Role to be added</p>
-              <p class="team-bio">Short bio to be added once confirmed.</p>
+              <h3 class="team-name">Livsharandeep Singh</h3>
+              <p class="team-role">Co-Founder &middot; Finance &amp; Operations Manager</p>
+              <p class="team-bio">Oversees studio finances, planning and day-to-day project operations.</p>
             </div>
           </article>
 
-          <!-- Placeholder: real name, role, bio and square WebP photo pending (see CONTENT_TODO.md) -->
-          <article class="team-card" data-placeholder="true">
+          <article class="team-card">
             <div class="team-photo-wrap">
-              <div class="team-photo-placeholder">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="8" r="4"/>
-                  <path d="M4 20c1.6-4 5-6 8-6s6.4 2 8 6"/>
-                </svg>
-                <span>Photo coming soon</span>
-              </div>
+              <img src="assets/images/team/abhishek-sahani.webp" alt="Portrait of Abhishek Sahani, Co-Founder and Business Development Executive at SiteCamp Studio" width="512" height="512" loading="lazy" decoding="async">
             </div>
             <div class="team-body">
-              <h3 class="team-name">Team Member 3</h3>
-              <p class="team-role">Role to be added</p>
-              <p class="team-bio">Short bio to be added once confirmed.</p>
+              <h3 class="team-name">Abhishek Sahani</h3>
+              <p class="team-role">Co-Founder &middot; Business Development Executive</p>
+              <p class="team-bio">Drives client outreach, partnerships and studio growth.</p>
             </div>
           </article>
 
-          <!-- Placeholder: real name, role, bio and square WebP photo pending (see CONTENT_TODO.md) -->
-          <article class="team-card" data-placeholder="true">
+          <article class="team-card">
             <div class="team-photo-wrap">
-              <div class="team-photo-placeholder">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="8" r="4"/>
-                  <path d="M4 20c1.6-4 5-6 8-6s6.4 2 8 6"/>
-                </svg>
-                <span>Photo coming soon</span>
-              </div>
+              <img src="assets/images/team/gourav-singh.webp" alt="Portrait of Gourav Singh, Team Assistant at SiteCamp Studio" width="512" height="512" loading="lazy" decoding="async">
             </div>
             <div class="team-body">
-              <h3 class="team-name">Team Member 4</h3>
-              <p class="team-role">Role to be added</p>
-              <p class="team-bio">Short bio to be added once confirmed.</p>
+              <h3 class="team-name">Gourav Singh</h3>
+              <p class="team-role">Team Assistant</p>
+              <p class="team-bio">Supports coordination and day-to-day tasks across projects.</p>
             </div>
           </article>
         </div>
