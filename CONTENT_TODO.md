@@ -15,9 +15,9 @@ Replace every placeholder item listed below before launching SiteCamp Studio pub
     ```
 
 ## 1. Launch Blockers: Contact Details & Domain
-- [ ] **LAUNCH BLOCKER:** Replace placeholder phone number `+91 00000 00000` / `tel:+910000000000` across `js/config/site-config.js` and all HTML pages.
-- [ ] **LAUNCH BLOCKER:** Remove the `(placeholder)` label beside the phone number on `contact.html`.
-- [ ] **LAUNCH BLOCKER:** Add `"telephone"` back into the `Organization` schema in `index.html` once the real phone number is live.
+- [x] Replace placeholder phone number across `js/config/site-config.js` and all HTML pages (`+91 62847 29381` / `tel:+916284729381`).
+- [x] Remove the `(placeholder)` label beside the phone number on `contact.html`.
+- [x] Add `"telephone"` back into the `Organization` schema in `index.html`.
 - [ ] Confirm final domain URL and update `siteUrl` in `js/config/site-config.js`, canonical tags, Open Graph URLs, `robots.txt` and `sitemap.xml`.
 - [ ] Replace placeholder email `hello@sitecampstudio.xyz` if the studio uses a different address (in `js/config/site-config.js` and HTML pages).
 

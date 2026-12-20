@@ -906,6 +906,40 @@
   text-decoration: underline;
 }
 
+.footer-links .whatsapp-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--color-accent-text);
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  max-width: 100%;
+  word-break: break-word;
+}
+
+.footer-links .whatsapp-link:hover {
+  color: var(--color-accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-links .whatsapp-link svg {
+  flex-shrink: 0;
+}
+
+.whatsapp-btn {
+  margin-top: var(--space-1);
+  color: var(--color-accent-text);
+  border-color: rgba(209, 107, 69, 0.55);
+  border-radius: var(--radius-sm);
+}
+
+.whatsapp-btn:hover {
+  color: var(--color-text);
+  border-color: var(--color-accent);
+  background-color: var(--color-accent-soft);
+}
+
 .footer-bottom {
   display: flex;
   flex-direction: column;

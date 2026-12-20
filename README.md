@@ -31,7 +31,7 @@ Static HTML is the single source of truth for all page content so search engines
 Edit `js/config/site-config.js` to set:
 - `siteUrl`
 - `email`
-- `phoneDisplay` and `phoneHref`
+- `phoneDisplay`, `phoneHref` and `whatsappHref`
 - `web3formsKey`
 - `ga4MeasurementId`
 
@@ -54,6 +54,7 @@ Tracked conversion events:
 - `cta_click`
 - `phone_click`
 - `email_click`
+- `whatsapp_click`
 
 ## Hosting on GitHub Pages
 1. Push this repository to GitHub.

@@ -6,8 +6,9 @@ export const SITE_CONFIG = {
   studioName: "SiteCamp Studio",
   siteUrl: "https://sitecampstudio.xyz",
   email: "hello@sitecampstudio.xyz",
-  phoneDisplay: "+91 00000 00000",
-  phoneHref: "tel:+910000000000",
+  phoneDisplay: "+91 62847 29381",
+  phoneHref: "tel:+916284729381",
+  whatsappHref: "https://wa.me/916284729381?text=Hi%20SiteCamp%20Studio%2C%20I%20would%20like%20to%20discuss%20a%20website%20project.",
 
   /* Web3Forms free tier access key.
    * Create one at https://web3forms.com and paste it here.

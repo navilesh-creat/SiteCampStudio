@@ -103,6 +103,13 @@ export function initTracking() {
       return;
     }
 
+    if (href.startsWith("https://wa.me/")) {
+      trackEvent("whatsapp_click", {
+        link_location: target.dataset.trackLocation || "page"
+      });
+      return;
+    }
+
     const ctaName = target.dataset.trackCta;
     if (ctaName) {
       trackEvent("cta_click", {
